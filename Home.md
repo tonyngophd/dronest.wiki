@@ -10,7 +10,7 @@ They can post their arts, follow other users and get followed by others
 ## Technologies
 - Python/Flask/SqlAlchemy backend
 - JavaScript/React-Redux frontend
-- (Bonus) Websocket instant messaging
+- (Bonus) Websocket/Sequelize instant messaging
 
 ## List of MVPs
 ### Basics
