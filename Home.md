@@ -1,4 +1,4 @@
-Welcome to the dronest wiki!
+Welcome to the Dronest wiki!
 
 This is the capstone project for App Academy Full Stack Software Engineering Graduation
 
@@ -21,7 +21,19 @@ They can post their arts, follow other users and get followed by others
 - Likes, Saves (Favorites) and Comments
 - Send direct messages
 ### Bonuses
+- Mention (@), hastags (#)
+- Notifications (of new posts, messages, likes, mentioned)
 - Websocket for instant messaging
 - Locations (google maps)
 - Attractions around the locations
+- Dedicated Profile page with
+ * List of user Equipment (drones)
+ * Reputation (how many posts, likes, average likes per post)
+- Business/Pro user: They are for hire
+- Groups/Categories: Everyday, Commercial...
+
+## Database Schema
+
+
+## Sketches
 
