@@ -38,6 +38,7 @@ They can post their arts, follow other users and get followed by others
 
 
 ## Database Schema
+[Databse Schema Link](https://drawsql.app/some-team/diagrams/dronest)
 
 
 ## Sketches
