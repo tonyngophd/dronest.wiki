@@ -8,8 +8,9 @@ Users can sign up for accounts.
 They can post their arts, follow other users and get followed by others
 
 ## Technologies
-   - Flask/SqlAlchemy backend
-   - React-Redux frontend
+- Python/Flask/SqlAlchemy backend
+- JavaScript/React-Redux frontend
+- (Bonus) Websocket instant messaging
 
 ## List of MVPs
 ### Basics
