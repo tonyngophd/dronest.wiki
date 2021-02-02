@@ -21,6 +21,7 @@ They can post their arts, follow other users and get followed by others
 - Likes, Saves (Favorites) and Comments
 - Send direct messages
 ### Bonuses
+- Stories
 - Mention (@), hastags (#)
 - Notifications (of new posts, messages, likes, mentioned)
 - Websocket for instant messaging
