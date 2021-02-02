@@ -22,9 +22,9 @@ They can post their arts, follow other users and get followed by others
 - Send direct messages
 ### Bonuses
 - Stories
-- Mention (@), hastags (#)
+- Mention (@), hastags (#), Emoji (😂)
 - Notifications (of new posts, messages, likes, mentioned)
-- Websocket for instant messaging
+- Websocket for instant messaging: 1-to-1 or group chats
 - Locations (google maps)
 - Attractions around the locations
 - Dedicated Profile page with
@@ -32,6 +32,10 @@ They can post their arts, follow other users and get followed by others
  * Reputation (how many posts, likes, average likes per post)
 - Business/Pro user: They are for hire
 - Groups/Categories: Everyday, Commercial...
+- ThreeJS-React to render equipment in 3D, or have 3D video
+- Chart and x-y line graphs (stock style) for displaying posts over time
+- Mobile apps (Android): could use React-Native for both Android and iOS
+
 
 ## Database Schema
 
