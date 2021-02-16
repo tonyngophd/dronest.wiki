@@ -36,6 +36,8 @@ They can post their arts, follow other users and get followed by others
 - ThreeJS-React to render equipment in 3D, or have 3D video
 - Chart and x-y line graphs (stock style) for displaying posts over time
 - Mobile apps (Android): could use React-Native for both Android and iOS
+- Auto-play demo
+- Dark mode-light mode
 
 
 ## Database Schema
