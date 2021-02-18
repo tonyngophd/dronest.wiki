@@ -11,6 +11,7 @@ They can post their arts, follow other users and get followed by others
 - Python/Flask/SqlAlchemy backend
 - JavaScript/React-Redux frontend
 - (Bonus) Websocket/Sequelize instant messaging
+- (Bonus) React-native
 
 ## List of MVPs
 ### Basics
