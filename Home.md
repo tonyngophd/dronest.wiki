@@ -23,22 +23,24 @@ They can post their arts, follow other users and get followed by others
 - Likes, Saves (Favorites) and Comments
 - Send direct messages
 ### Bonuses
-- Stories
+- Dark mode-light mode
 - Mention (@), hastags (#), Emoji (😂)
-- Notifications (of new posts, messages, likes, mentioned)
 - Websocket for instant messaging: 1-to-1 or group chats
 - Locations (google maps)
-- Attractions around the locations
 - Dedicated Profile page with
   * List of user Equipment (drones)
   * Reputation (how many posts, likes, average likes per post)
+- ThreeJS-React to render equipment in 3D, or have 3D video
+
+- Stories
+- Notifications (of new posts, messages, likes, mentioned)
+
+- Attractions around the locations
 - Business/Pro user: They are for hire
 - Groups/Categories: Everyday, Commercial...
-- ThreeJS-React to render equipment in 3D, or have 3D video
 - Chart and x-y line graphs (stock style) for displaying posts over time
 - Mobile apps (Android): could use React-Native for both Android and iOS
 - Auto-play demo
-- Dark mode-light mode
 
 
 ## Database Schema
