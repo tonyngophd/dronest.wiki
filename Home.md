@@ -30,8 +30,8 @@ They can post their arts, follow other users and get followed by others
 - Dedicated Profile page with
   * List of user Equipment (drones)
   * Reputation (how many posts, likes, average likes per post)
-- ThreeJS-React to render equipment in 3D, or have 3D video
 - Stories
+- ThreeJS-React to render equipment in 3D, or have 3D video
 - Notifications (of new posts, messages, likes, mentioned)
 - Attractions around the locations
 - Business/Pro user: They are for hire
