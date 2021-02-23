@@ -48,3 +48,4 @@ They can post their arts, follow other users and get followed by others
 ## Sketches
 
 ## Installation
+[Detailed Instructions for Installation](https://github.com/suasllc/dronest/wiki/Installation-Details)
