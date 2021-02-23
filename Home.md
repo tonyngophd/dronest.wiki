@@ -47,3 +47,4 @@ They can post their arts, follow other users and get followed by others
 
 ## Sketches
 
+## Installation
