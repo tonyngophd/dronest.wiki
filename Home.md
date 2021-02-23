@@ -12,6 +12,7 @@ They can post their arts, follow other users and get followed by others
 - JavaScript/React-Redux frontend
 - (Bonus) Websocket/Sequelize instant messaging
 - (Bonus) React-native
+[More Details](https://github.com/suasllc/dronest/wiki/Detailed-List-of-Technologies)
 
 ## List of MVPs
 ### Basics
